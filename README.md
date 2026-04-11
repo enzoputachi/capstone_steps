@@ -17,17 +17,17 @@ This guide walks you through deploying a highly available, secure, and scalable 
 ### The 6-Phase Plan
 
 ```
-PHASE 1 — Tools & Domain Setup             (Day 1–2)
+PHASE 1 — Tools & Domain Setup            
     ↓
-PHASE 2 — Build AWS Network (Terraform)    (Day 3–5)
+PHASE 2 — Build AWS Network (Terraform) 
+
+PHASE 3 — Create Kubernetes Cluster (Kops) 
     ↓
-PHASE 3 — Create Kubernetes Cluster (Kops) (Day 6–9)
+PHASE 4 — Deploy TaskApp onto the Cluster  
     ↓
-PHASE 4 — Deploy TaskApp onto the Cluster  (Day 10–14)
+PHASE 5 — Connect Domain + HTTPS        
     ↓
-PHASE 5 — Connect Domain + HTTPS           (Day 15–17)
-    ↓
-PHASE 6 — Security, Docs & Cleanup         (Day 18–21)
+PHASE 6 — Security, Docs & Cleanup   
 ```
 
 ### Architecture Overview
